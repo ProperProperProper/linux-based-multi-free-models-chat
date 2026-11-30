@@ -1,5 +1,8 @@
 title: Linux Based Multi Free Models Chat
 description: Local-first multi-model coding console for Linux using free Nemotron models and GPT-OSS 20B.
+url: https://properproperproper.github.io
+baseurl: /linux-based-multi-free-models-chat
+author: ProperProperProper
 theme: jekyll-theme-cayman
 plugins:
   - jekyll-seo-tag
