@@ -1,14 +1,40 @@
 # Linux Based Multi Free Models Chat
 
+> A free, local-first Linux AI coding assistant with automatic multi-model routing, Nemotron, GPT-OSS 20B, memory, and developer tools.
+
+[![Linux](https://img.shields.io/badge/platform-openSUSE%20%7C%20Linux-35a854?logo=linux&logoColor=white)](https://www.opensuse.org/)
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776ab?logo=python&logoColor=white)](https://www.python.org/)
+[![Rust memory](https://img.shields.io/badge/MemT%20memory-PyTorch-ee4c2c?logo=pytorch&logoColor=white)](memt-native-memory/)
+[![Free models](https://img.shields.io/badge/models-free%20Nemotron%20%2B%20local%20GPT--OSS-8a2be2)](#models-and-routing)
+
 Project landing page: [docs/index.md](docs/index.md) (GitHub Pages-ready).
 
-Linux Based Multi Free Models Chat is a local-first coding assistant console that combines free NVIDIA Nemotron chat models, a local GPT-OSS 20B model, persistent memory, CPU-based Transformers specialists, file attachments, GitHub access, and unrestricted local coding tools.
+Linux Based Multi Free Models Chat is a **local AI coding assistant**, **multi-model chat console**, and **developer automation tool** for Linux. It combines free NVIDIA Nemotron chat models with optional local GPT-OSS 20B inference, persistent memory, file attachments, GitHub access, and controlled terminal/file tools. It is designed for a standard openSUSE laptop with 16 GB RAM and does not require an NVIDIA GPU.
 
-The project is designed to run on an ordinary openSUSE laptop. It keeps the user interface and orchestration in Python, uses CPU-friendly services by default, and can route requests between local and hosted models.
+The Python console routes routine questions, coding tasks, and harder reasoning requests to the most suitable available model. It keeps the user informed with visible progress, route selection, elapsed time, and token usage.
 
 ![Linux Based Multi Free Models Chat portal](docs/assets/portal-screenshot.png)
 
 *Portal screenshot showing model selection, chat history, progress, token usage, file attachment, and coding shortcuts.*
+
+## Why use it
+
+- **One coding workspace:** chat, files, terminal commands, machine inspection, and GitHub operations in one console.
+- **Free-first routing:** use available Nemotron models or fall back to local GPT-OSS instead of requiring a paid API.
+- **Local and private by design:** memory, attachments, and local-model inference stay on the machine unless you choose a hosted endpoint.
+- **Laptop-friendly:** CPU-first defaults work on openSUSE with 16 GB RAM.
+
+## Table of contents
+
+- [Features](#features)
+- [Architecture](#architecture)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Models and routing](#model-routing)
+- [Persistent memory](#persistent-memory)
+- [Running the web console](#running-the-web-console)
+- [Troubleshooting](#troubleshooting)
+- [Security](#security-and-publication-checklist)
 
 ## Features
 
