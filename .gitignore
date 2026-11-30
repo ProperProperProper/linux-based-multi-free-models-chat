@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+memory_store.json
+*.log
+.DS_Store
+models/
+*.gguf
+*.gguf.part
+*.safetensors
+*.bin
+memt-native-memory/.git/
