@@ -6,6 +6,8 @@ Linux Based Multi Free Models Chat is a local-first coding assistant console tha
 
 The project is designed to run on an ordinary openSUSE laptop. It keeps the user interface and orchestration in Python, uses CPU-friendly services by default, and can route requests between local and hosted models.
 
+![Linux Based Multi Free Models Chat portal](docs/assets/portal-screenshot.png)
+![Linux Based Multi Free Models Chat portal](docs/assets/portal-screenshot.png)
 
 *Portal screenshot showing model selection, chat history, progress, token usage, file attachment, and coding shortcuts.*
 
