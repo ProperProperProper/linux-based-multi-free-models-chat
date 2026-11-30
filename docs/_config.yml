@@ -1,0 +1,7 @@
+title: Linux Based Multi Free Models Chat
+description: Local-first multi-model coding console for Linux using free Nemotron models and GPT-OSS 20B.
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+twitter:
+  card: summary_large_image
