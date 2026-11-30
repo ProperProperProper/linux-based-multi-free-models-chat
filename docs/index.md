@@ -4,6 +4,7 @@ title: Linux Based Multi Free Models Chat | Local AI Coding Console
 description: A local-first Linux coding assistant that routes work across free NVIDIA Nemotron models and local GPT-OSS 20B with memory, tools, and file attachments.
 keywords: local AI coding assistant, Linux AI, NVIDIA Nemotron, GPT-OSS 20B, multi-model chat, llama.cpp, MemT memory, developer tools
 image: /assets/social-preview.png
+author: ProperProperProper
 ---
 
 <meta name="author" content="Linux Based Multi Free Models Chat contributors">
@@ -11,6 +12,7 @@ image: /assets/social-preview.png
 <meta property="og:type" content="website">
 <meta property="og:title" content="Linux Based Multi Free Models Chat | Local AI Coding Console">
 <meta property="og:description" content="Route coding and reasoning tasks across free Nemotron models and local GPT-OSS 20B on Linux.">
+<meta property="og:url" content="https://properproperproper.github.io/linux-based-multi-free-models-chat/">
 <meta property="og:image" content="/assets/social-preview.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -18,6 +20,7 @@ image: /assets/social-preview.png
 <meta name="twitter:title" content="Linux Based Multi Free Models Chat">
 <meta name="twitter:description" content="A local-first multi-model coding console for Linux.">
 <meta name="twitter:image" content="/assets/social-preview.png">
+<link rel="canonical" href="https://properproperproper.github.io/linux-based-multi-free-models-chat/">
 
 <script type="application/ld+json">
 {
@@ -26,7 +29,7 @@ image: /assets/social-preview.png
   "name": "Linux Based Multi Free Models Chat",
   "applicationCategory": "DeveloperApplication",
   "operatingSystem": "Linux",
-  "description": "A local-first coding console routing work across free NVIDIA Nemotron models and local GPT-OSS 20B.",
+  "description": "A free local AI coding assistant and multi-model chat console for Linux using NVIDIA Nemotron, GPT-OSS 20B, memory, and developer tools.",
   "softwareHelp": {"@type": "CreativeWork", "url": "../README.md"}
 }
 </script>
