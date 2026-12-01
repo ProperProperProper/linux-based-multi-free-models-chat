@@ -1,40 +1,30 @@
 # Linux Based Multi Free Models Chat
 
-> A free, local-first Linux AI coding assistant with automatic multi-model routing, Nemotron, GPT-OSS 20B, memory, and developer tools.
+A Python chat application for Linux that routes requests to configured NVIDIA hosted models and can use an optional local GPT-OSS server. It includes a browser console, local memory, and tools for file and shell operations.
 
-[![Linux](https://img.shields.io/badge/platform-openSUSE%20%7C%20Linux-35a854?logo=linux&logoColor=white)](https://www.opensuse.org/)
-[![Python](https://img.shields.io/badge/Python-3.11%2B-3776ab?logo=python&logoColor=white)](https://www.python.org/)
-[![Rust memory](https://img.shields.io/badge/MemT%20memory-PyTorch-ee4c2c?logo=pytorch&logoColor=white)](memt-native-memory/)
-[![Free models](https://img.shields.io/badge/models-free%20Nemotron%20%2B%20local%20GPT--OSS-8a2be2)](#models-and-routing)
+## Requirements
 
-Project landing page: [docs/index.md](docs/index.md) (GitHub Pages-ready).
+- Linux (the project is documented for openSUSE)
+- Python 3.11 or newer
+- Python packages: Flask, OpenAI-compatible client, PyTorch, Transformers, and sentence-transformers
+- NVIDIA API credentials for hosted inference; local GPT-OSS requires a separately installed llama.cpp server and model
+- A graphical terminal emulator for interactive terminal tools
 
-Linux Based Multi Free Models Chat is a **local AI coding assistant**, **multi-model chat console**, and **developer automation tool** for Linux. It combines free NVIDIA Nemotron chat models with optional local GPT-OSS 20B inference, persistent memory, file attachments, GitHub access, and controlled terminal/file tools. It is designed for a standard openSUSE laptop with 16 GB RAM and does not require an NVIDIA GPU.
+## Quick start
 
-The Python console routes routine questions, coding tasks, and harder reasoning requests to the most suitable available model. It keeps the user informed with visible progress, route selection, elapsed time, and token usage.
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install flask openai torch transformers sentence-transformers
+export NVIDIA_API_KEY="<NVIDIA_API_KEY>"
+./run.sh
+```
 
-![Linux Based Multi Free Models Chat portal](docs/assets/portal-screenshot.png)
+Open `http://127.0.0.1:5000/`. The app currently binds to all interfaces by default; do not expose it to an untrusted network without adding suitable access controls. Never commit credentials or the local memory store.
 
-*Portal screenshot showing model selection, chat history, progress, token usage, file attachment, and coding shortcuts.*
+## Architecture and limitations
 
-## Why use it
-
-- **One coding workspace:** chat, files, terminal commands, machine inspection, and GitHub operations in one console.
-- **Free-first routing:** use available Nemotron models or fall back to local GPT-OSS instead of requiring a paid API.
-- **Local and private by design:** memory, attachments, and local-model inference stay on the machine unless you choose a hosted endpoint.
-- **Laptop-friendly:** CPU-first defaults work on openSUSE with 16 GB RAM.
-
-## Table of contents
-
-- [Features](#features)
-- [Architecture](#architecture)
-- [Requirements](#requirements)
-- [Installation](#installation)
-- [Models and routing](#model-routing)
-- [Persistent memory](#persistent-memory)
-- [Running the web console](#running-the-web-console)
-- [Troubleshooting](#troubleshooting)
-- [Security](#security-and-publication-checklist)
+The Flask application coordinates the browser UI, model routing, optional local memory and coding tools. NVIDIA inference uses a remote provider; local GPT-OSS is an optional separate OpenAI-compatible service. Availability and terms of hosted models can change. Shell and file tools have broad access under the running user's account. The memory implementation is a sidecar; it does not modify hosted model internals. See the sections below for configuration and operation details.
 
 ## Features
 
@@ -405,4 +395,8 @@ Before publishing this project:
 
 ## License
 
-The application code can be distributed under the license chosen for this project. The vendored `memt-native-memory` implementation retains its Apache-2.0 license and attribution. Review the licenses of downloaded model weights and third-party dependencies before redistribution.
+No license is specified for the application code in this repository. The vendored `memt-native-memory` implementation retains its Apache-2.0 license and attribution. Review third-party and model-weight terms separately.
+
+## Validation
+
+No automated test suite is currently documented. For a basic import/syntax check, run `python -m compileall -q .` in the project environment. A live check requires configured provider credentials; local inference also requires the separately installed llama.cpp service.
